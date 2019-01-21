@@ -1,4 +1,8 @@
 ### Print Matrix
+```
+let matrix = createMatrix(3, 3);
+printMatrix(matrix);
+```
 ````
 function printMatrix(matrix) {
   let getSeperator = function(w, l) {

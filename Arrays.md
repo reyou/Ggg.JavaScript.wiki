@@ -1,3 +1,37 @@
+### Create Matrix
+````
+function createMatrix(n) {
+  let matrix = [];
+  let counter = 1;
+  for (let i = 0; i < n; i++) {
+    matrix[i] = [];
+    for (let j = 0; j < n; j++) {
+      matrix[i][j] = counter;
+      counter++;
+    }
+  }
+  return matrix;
+}
+function printMatrix(matrix) {
+  for (let i = 0; i < matrix.length; i++) {
+    let builder = "";
+    for (let j = 0; j < matrix[i].length; j++) {
+      builder += matrix[i][j];
+      if (matrix[i][j] < 10) {
+        builder += "   ";
+      } else {
+        builder += "  ";
+      }
+    }
+    console.log(builder);
+    console.log("");
+  }
+}
+let matrix = createMatrix(3);
+printMatrix(matrix);
+````
+***
+
 ### Print Matrix
 ```
 let matrix = createMatrix(3, 3);

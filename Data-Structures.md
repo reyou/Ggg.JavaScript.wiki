@@ -1,3 +1,44 @@
+### Queue
+```
+public class MyQueue<T> {
+    private static class QueueNode<T>{
+        private T data;
+        private QueueNode<T> next;
+        public QueueNode(T data){
+            this.data = data;
+        }
+    }
+    private QueueNode<T> first;
+    private QueueNode<T> last;
+    public void Add(T item){
+        QueueNode<T> t = new QueueNode<>(item);
+        if(last != null){
+            last.next = t;
+        }
+        last = t;
+        if(first == null){
+            first = last;
+        }
+    }
+    public T Remove() throws Exception {
+        if (first == null) throw  new Exception("Queue is empty.");
+        T t = first.data;
+        first = first.next;
+        if(first == null){
+            last = null;
+        }
+        return t;
+    }
+    public T Peek() throws Exception {
+        if(first == null) throw  new Exception("Queue is empty");
+        return first.data;
+    }
+    public boolean isEmpty(){
+        return first == null;
+    }
+}
+```
+* * * 
 ### Stack
 ```
 public class MyStack<T>{

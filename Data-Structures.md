@@ -39,7 +39,61 @@ public class MyQueue<T> {
 }
 ```
 * * * 
-### Stack
+### Stack JavaScript
+```
+let stack = function() {
+  this.head = null;
+  this.push = function(val) {
+    let newItem = {
+      val: val,
+      next: null
+    };
+    newItem.next = this.head;
+    this.head = newItem;
+  };
+  this.pop = function() {
+    if (this.head) {
+      let val = this.head.val;
+      this.head = this.head.next;
+      return val;
+    } else {
+      throw "Stack is empty.";
+    }
+  };
+  this.peek = function() {
+    return this.head.val;
+  };
+  this.isEmpty = function() {
+    return this.head == null;
+  };
+};
+function generate(num) {
+  let stack1 = new stack();
+  for (let i = 0; i < num; i++) {
+    var min = 0;
+    var max = 9;
+    let random = Math.floor(Math.random() * (+max - +min)) + +min;
+    stack1.push(random);
+    console.log("Added:", random);
+  }
+  return stack1;
+}
+function print(stack2) {
+  console.log("\nPrinting:");
+  while (true) {
+    let isEmpty = stack2.isEmpty();
+    if (isEmpty) {
+      break;
+    }
+    let val = stack2.pop();
+    console.log(val);
+  }
+}
+let stack2 = generate(5);
+print(stack2);
+```
+* * * 
+### Stack Java
 ```
 public class MyStack<T>{
      private static class StackNode<T>{

@@ -1,3 +1,7 @@
+### Useful Array Methods
+
+![](https://i.imgur.com/rENkoAr.png)
+
 ### Create Matrix
 ````
 function createMatrix(n) {

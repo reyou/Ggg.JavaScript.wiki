@@ -1,5 +1,8 @@
 ### Spread Operators (Three Dots)
 
+* Title:	Three dots ( … ) in JavaScript - DEV Community 👩‍💻👨‍💻
+  * Url:	https://dev.to/sagar/three-dots---in-javascript-26ci
+
 The spread operator is used to expand elements of an iterable (like an array) into places where multiple elements can fit.
 
 ```

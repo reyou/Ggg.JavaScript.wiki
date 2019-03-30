@@ -1,3 +1,21 @@
+### Spread Operators (Three Dots)
+
+The spread operator is used to expand elements of an iterable (like an array) into places where multiple elements can fit.
+
+```
+function myFunc(x, y, ...params) { // used rest operator here
+  console.log(x);
+  console.log(y);
+  console.log(params);
+}
+
+var inputs = ["a", "b", "c", "d", "e", "f"];
+myFunc(...inputs); // used spread operator here
+// "a"
+// "b"
+// ["c", "d", "e", "f"]
+```
+
 ### Useful Array Methods
 
 ![](https://i.imgur.com/rENkoAr.png)

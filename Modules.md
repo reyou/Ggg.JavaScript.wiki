@@ -1,0 +1,52 @@
+### Intro
+
+```
+export class Name {
+    first: any;
+    second: any;
+    constructor(first, second) {
+        this.first = first;
+        this.second = second;
+    }
+    get nameMessage() {
+        return `Hello ${this.first} ${this.second}`;
+    }
+}
+export class WeatherLocation {
+    weather: any;
+    city: any;
+    constructor(weather, city) {
+        this.weather = weather;
+        this.city = city;
+    }
+    get weatherMessage() {
+        return `It is ${this.weather} in ${this.city}`;
+    }
+}
+```
+```
+import { Name, WeatherLocation } from "./modules/NameAndWeather";
+import { Name as OtherName } from "./modules/DuplicateName";
+```
+```
+let name = new Name("Adam", "Freeman");
+let loc = new WeatherLocation("raining", "London");
+```
+
+### Importing All of the Types in a Module
+
+```
+import * as NameAndWeatherLocation from "./modules/NameAndWeather";
+import { Name as OtherName } from "./modules/DuplicateName";
+```
+```
+let name = new NameAndWeatherLocation.Name("Adam", "Freeman");
+let loc = new NameAndWeatherLocation.WeatherLocation("raining", "London");
+let other = new OtherName();
+console.log(name.nameMessage);
+console.log(loc.weatherMessage);
+console.log(other.message);
+```
+
+
+
